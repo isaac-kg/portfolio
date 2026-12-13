@@ -332,6 +332,7 @@ textarea {
 }
 
 .about,
+.experience,
 .projects,
 .contact {
   padding: 4.5rem 0;
@@ -345,6 +346,7 @@ textarea {
 }
 
 .about h2,
+.experience h2,
 .section-head h2,
 .form-card h2 {
   font-size: clamp(2rem, 4vw, 3rem);
@@ -399,6 +401,81 @@ textarea {
 .about__visual img {
   width: min(100%, 420px);
   margin-inline: auto;
+}
+
+.experience__grid {
+  display: grid;
+  gap: 1.5rem;
+  align-items: start;
+}
+
+.role {
+  margin-top: 1rem;
+  padding: 1.35rem 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+}
+
+.role--study {
+  margin-top: 0;
+}
+
+.role--study h2 {
+  font-size: clamp(1.6rem, 3vw, 2.1rem);
+}
+
+.role__header {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.35rem 1rem;
+  margin-bottom: 0.35rem;
+}
+
+.role h3 {
+  font-size: 1.25rem;
+  letter-spacing: -0.03em;
+}
+
+.role__company {
+  color: var(--muted);
+  margin-top: 0.2rem;
+}
+
+.role__date {
+  margin-top: 0.75rem;
+  color: var(--green);
+  font-family: var(--mono);
+  font-size: 12px;
+}
+
+.role ul {
+  margin-top: 0.85rem;
+}
+
+.role li {
+  position: relative;
+  margin-top: 0.7rem;
+  padding-left: 1rem;
+  color: var(--muted);
+}
+
+.role li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55rem;
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--green);
+  box-shadow: 0 0 12px rgba(183, 247, 116, 0.5);
+}
+
+.role--study p:last-child {
+  margin-top: 0.85rem;
+  color: var(--muted);
 }
 
 .projects {
@@ -667,9 +744,14 @@ form .btn {
     color: var(--ink-on-green);
   }
 
-  .about__grid {
+  .about__grid,
+  .experience__grid {
     grid-template-columns: 1.15fr 0.85fr;
     gap: 3.5rem;
+    align-items: start;
+  }
+
+  .about__grid {
     align-items: center;
   }
 
@@ -684,6 +766,7 @@ form .btn {
   }
 
   .about,
+  .experience,
   .projects,
   .contact {
     padding: 6rem 0;
